@@ -1,0 +1,96 @@
+/* Reset margin,padding */
+body {
+    margin: 0 !important;
+    padding: 0 !important
+}
+
+.red {
+    border: 1px solid red
+}
+
+.green {
+    border: 1px solid green
+}
+
+.banner {
+    height: 689px;
+    background: url(./banner.jpg) center center no-repeat;
+    padding: 20px;
+
+    .about-sign-in {
+        height: 80px;
+        width: 100%;
+        text-align: right;
+
+        .about,
+        .sign-in {
+            text-decoration: none;
+            margin-top: 24px;
+            padding: 10px 15px;
+            display: inline-flex;
+            text-transform: uppercase;
+        }
+
+        .sign-in {
+            margin-right: 68.7px;
+            margin-left: 20.1px;
+            border: 1px solid green;
+            border-radius: 17.8px;
+
+        }
+
+
+    }
+
+    .logo {
+        height: 100px;
+        background: url(./hapoERP.png) center center no-repeat;
+        margin-top: 40px;
+
+    }
+
+    .text {
+        text-align: center;
+        margin-top: 30px;
+
+    }
+
+    .btn-start {
+        text-align: center;
+
+        button {
+            text-align: center;
+            border: 1px solid green;
+            border-radius: 20px;
+            padding: 10px 15px;
+            margin-top: 20px;
+            text-transform: uppercase;
+            cursor: pointer
+        }
+
+
+    }
+
+    .content-center {
+
+        .left,
+        .center,
+        .right {
+            width: 33%;
+            display: inline-block;
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 40px;
+        }
+
+        span {
+            display: block;
+            font-size: 25px
+        }
+
+        img {
+            width: 30px;
+            height: 30px;
+        }
+    }
+}
